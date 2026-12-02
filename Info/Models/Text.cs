@@ -44,6 +44,8 @@ public sealed class Text
     // Kategoria tekstu – relacja wymagana
     [Display(Name = "Kategoria tekstu:")]
     public int CategoryId { get; set; }
+
+    [ForeignKey("CategoryId")]
     public Category Category { get; set; } = null!;
 
     // Autor tekstu – relacja opcjonalna

@@ -7,9 +7,9 @@ namespace Info.Data;
 public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
     : IdentityDbContext(options)
 {
-    public DbSet<Category>? Categories { get; set; }
-    public DbSet<Text>? Texts { get; set; }
-    public DbSet<Opinion>? Opinions { get; set; }
+    public DbSet<Category> Categories { get; set; }
+    public DbSet<Text> Texts { get; set; }
+    public DbSet<Opinion> Opinions { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
